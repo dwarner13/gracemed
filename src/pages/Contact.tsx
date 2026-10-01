@@ -90,7 +90,9 @@ const Contact = () => {
                   <div>
                     <h3 className="text-lg font-semibold text-gray-800 mb-1">Hours</h3>
                     <div className="text-gray-600">
-                      <p>Please call the clinic for current hours.</p>
+                      {clinic.hours.map(({ day, time }) => (
+                        <p key={day}>{day}: {time}</p>
+                      ))}
                     </div>
                   </div>
                 </div>

@@ -169,7 +169,7 @@ const Home = () => {
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: Users, title: 'Experienced Doctors', text: 'Our team of highly qualified physicians provides expert care for your entire family.' },
-              { icon: Clock, title: 'Convenient Hours', text: 'Extended hours and Saturday appointments to accommodate your busy schedule.' },
+              { icon: Clock, title: 'Convenient Hours', text: 'Convenient weekday hours to accommodate your busy schedule.' },
               { icon: Heart, title: 'Comprehensive Care', text: 'From preventative care to chronic disease management, we address all your health needs.' },
               { icon: Award, title: 'Patient-Centered', text: 'We take the time to listen, understand your concerns, and provide personalized care.' },
             ].map((feature, i) => (

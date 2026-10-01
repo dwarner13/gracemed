@@ -6,16 +6,17 @@ export const clinic = {
   name: 'Grace Family Medical Clinic',
 
   // Phone
-  phoneDisplay: '(780) 652-2144',
-  phoneHref: 'tel:+17806522144',
+  phoneDisplay: '(780) 669-9215',
+  phoneHref: 'tel:7806699215',
+  phoneE164: '+17806699215',
 
   // Fax
   faxDisplay: '(780) 798-2274',
   faxHref: 'tel:+17807982274',
 
   // Email
-  email: 'admin@gracefamilymedicalclinic.com',
-  emailHref: 'mailto:admin@gracefamilymedicalclinic.com',
+  email: 'admin@grace-familymedicalclinic.com',
+  emailHref: 'mailto:admin@grace-familymedicalclinic.com',
 
   // Online booking (AVA EMR central booking)
   bookingUrl:
@@ -30,5 +31,21 @@ export const clinic = {
   postalCode: 'T6R 1N1',
   country: 'CA',
 
-  hours: 'Mon-Fri: 9am-7pm | Sat: 10am-5pm | Sun: Closed',
+  // Hours
+  hoursSummary: 'Mon & Thu: 9am-4pm | Tue, Wed & Fri: 9am-5pm | Sat-Sun: Closed',
+  hours: [
+    { day: 'Monday', time: '9:00 AM – 4:00 PM' },
+    { day: 'Tuesday', time: '9:00 AM – 5:00 PM' },
+    { day: 'Wednesday', time: '9:00 AM – 5:00 PM' },
+    { day: 'Thursday', time: '9:00 AM – 4:00 PM' },
+    { day: 'Friday', time: '9:00 AM – 5:00 PM' },
+    { day: 'Saturday', time: 'Closed' },
+    { day: 'Sunday', time: 'Closed' },
+    { day: 'Statutory Holidays', time: 'Closed' },
+  ],
+  // Schema.org openingHoursSpecification (24h times)
+  openingHoursSpec: [
+    { days: ['Monday', 'Thursday'], opens: '09:00', closes: '16:00' },
+    { days: ['Tuesday', 'Wednesday', 'Friday'], opens: '09:00', closes: '17:00' },
+  ],
 } as const;

@@ -32,9 +32,15 @@ const SEO = ({
     name: clinic.name,
     description: 'Family medical clinic in Edmonton providing comprehensive healthcare services.',
     url: siteUrl,
-    telephone: clinic.phoneHref.replace('tel:', ''),
+    telephone: clinic.phoneE164,
     faxNumber: clinic.faxHref.replace('tel:', ''),
     email: clinic.email,
+    openingHoursSpecification: clinic.openingHoursSpec.map(({ days, opens, closes }) => ({
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: days,
+      opens,
+      closes
+    })),
     address: {
       '@type': 'PostalAddress',
       streetAddress: clinic.streetAddress,

@@ -30,7 +30,7 @@ const Header = () => {
           </div>
           <div className="flex items-center">
             <Clock size={16} className="mr-2" />
-            <span>Mon-Fri: 9am-7pm | Sat: 10am-5pm | Sun: Closed</span>
+            <span>{clinic.hoursSummary}</span>
           </div>
         </div>
       </div>

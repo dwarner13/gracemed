@@ -208,7 +208,7 @@ const About = () => {
               { title: 'Experienced Healthcare Team', text: 'Our team of physicians, nurses, and support staff brings decades of combined experience in family medicine and primary care. We are committed to ongoing education and training to ensure we provide the most current, evidence-based care.' },
               { title: 'Comprehensive Services', text: 'We offer a wide range of medical services under one roof, from preventative care and routine check-ups to chronic disease management and specialized services. This integrated approach ensures coordinated, continuous care for all your health needs.' },
               { title: 'Patient-Centered Approach', text: 'We believe in treating the whole person, not just the illness. We take the time to listen to your concerns, answer your questions, and involve you in decisions about your healthcare. Your comfort and well-being are our top priorities.' },
-              { title: 'Convenient Care', text: 'We understand that accessing healthcare should be easy. That\'s why we offer extended hours, same-day appointments for urgent issues, online booking options, and a central Edmonton location with ample parking.' },
+              { title: 'Convenient Care', text: 'We understand that accessing healthcare should be easy. That\'s why we offer convenient weekday hours, same-day appointments for urgent issues, online booking options, and a central Edmonton location with ample parking.' },
             ].map((item, i) => (
               <Reveal key={item.title} delay={(i % 2) * 80}>
                 <div className="h-full rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg">

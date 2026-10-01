@@ -109,7 +109,9 @@ const Footer = () => {
               <li className="flex items-start">
                 <Clock size={20} className="mr-2 mt-1 flex-shrink-0" />
                 <div>
-                  <p>Please call the clinic for current hours.</p>
+                  {clinic.hours.map(({ day, time }) => (
+                    <p key={day}>{day}: {time}</p>
+                  ))}
                 </div>
               </li>
             </ul>

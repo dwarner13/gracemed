@@ -60,10 +60,10 @@ export const services: Service[] = [
     id: 2,
     title: "Walk-in Clinic",
     slug: "walk-in-clinic-edmonton",
-    shortDescription: "Convenient medical care for non-emergency conditions without an appointment, with extended hours to accommodate your schedule.",
+    shortDescription: "Convenient medical care for non-emergency conditions without an appointment, during regular weekday hours.",
     fullDescription: `
       <h2>Convenient Walk-in Clinic Services in Edmonton</h2>
-      <p>Our walk-in clinic at Grace Family Medical Clinic provides convenient medical care for non-emergency conditions without the need for an appointment. We understand that illness and injury don't always occur during regular business hours, which is why we offer extended hours to accommodate your busy schedule.</p>
+      <p>Our walk-in clinic at Grace Family Medical Clinic provides convenient medical care for non-emergency conditions without the need for an appointment. We understand that illness and injury don't always happen on schedule, which is why we offer flexible weekday access to care.</p>
       
       <h3>When to Use Our Walk-in Clinic</h3>
       <p>Our walk-in clinic is ideal for non-emergency medical concerns that require prompt attention, such as:</p>
@@ -88,7 +88,7 @@ export const services: Service[] = [
     `,
     icon: React.createElement(Clock, { size: 40 }),
     metaTitle: "Walk-in Clinic Edmonton | No Appointment Needed | Grace Family Medical",
-    metaDescription: "Convenient walk-in clinic in Edmonton with extended hours. Get prompt medical care for non-emergency conditions without an appointment.",
+    metaDescription: "Convenient weekday walk-in clinic in Edmonton. Get prompt medical care for non-emergency conditions without an appointment.",
     keywords: "walk-in clinic Edmonton, no appointment doctor Edmonton, urgent care, same day doctor, medical clinic Edmonton"
   },
   {
