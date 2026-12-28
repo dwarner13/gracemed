@@ -3,8 +3,8 @@ import { HelmetProvider } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import ServiceCard from '../components/ServiceCard';
 import CTA from '../components/CTA';
+import BookingMenu from '../components/BookingMenu';
 import { services } from '../data/services';
-import { clinic } from '../data/clinic';
 import { FileText, CheckCircle2, Calendar } from 'lucide-react';
 
 const MEDICAL_FORMS = [
@@ -95,14 +95,9 @@ const Services = () => {
                 An appointment and medical assessment may be required. Fees may apply depending on the
                 type and complexity of the form.
               </p>
-              <a
-                href={clinic.bookingUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-blue-600 px-6 py-3 font-semibold text-white transition duration-300 hover:bg-blue-700"
-              >
+              <BookingMenu align="start" className="inline-flex items-center justify-center gap-2 rounded-md bg-blue-600 px-6 py-3 font-semibold text-white transition duration-300 hover:bg-blue-700">
                 <Calendar size={18} /> Book an Appointment
-              </a>
+              </BookingMenu>
             </div>
           </div>
         </div>
