@@ -187,8 +187,6 @@ const ContactForm = ({ variant = 'full' }: ContactFormProps) => {
                 defaultValue="General Inquiry"
               >
                 <option value="General Inquiry">General Inquiry</option>
-                <option value="Appointment Request">Appointment Request</option>
-                <option value="Prescription Renewal">Prescription Renewal</option>
                 <option value="Billing or Insurance">Billing or Insurance</option>
                 <option value="Feedback">Feedback</option>
                 <option value="Other">Other</option>
