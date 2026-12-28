@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { CheckCircle } from 'lucide-react';
+import BookingMenu from './BookingMenu';
 
 interface FormData {
   name: string;
@@ -87,6 +88,10 @@ const ContactForm = ({ variant = 'full' }: ContactFormProps) => {
         Netlify form. Field names must stay in sync with the hidden detection
         form in index.html so Netlify registers them at build time.
       */}
+      <div className="mb-4 rounded-lg border border-blue-100 bg-blue-50 p-3">
+        <p className="mb-2 text-sm text-gray-700">For appointments or prescription refills, please use our online booking system. This form is for general inquiries only.</p>
+        <BookingMenu align="start" />
+      </div>
       <form
         name={FORM_NAME}
         method="POST"
@@ -182,8 +187,6 @@ const ContactForm = ({ variant = 'full' }: ContactFormProps) => {
                 defaultValue="General Inquiry"
               >
                 <option value="General Inquiry">General Inquiry</option>
-                <option value="Appointment Request">Appointment Request</option>
-                <option value="Prescription Renewal">Prescription Renewal</option>
                 <option value="Billing or Insurance">Billing or Insurance</option>
                 <option value="Feedback">Feedback</option>
                 <option value="Other">Other</option>
