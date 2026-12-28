@@ -119,7 +119,7 @@ const Contact = () => {
             {/* Contact Form */}
             <div>
               <h2 className="text-3xl font-bold text-gray-800 mb-6">Send Us a Message</h2>
-              <p className="text-gray-600 mb-8">Have a question or want to schedule an appointment? Fill out the form below and we'll get back to you as soon as possible.</p>
+              <p className="text-gray-600 mb-8">Have a general question? Fill out the form below and we'll get back to you as soon as possible. For appointments, use the online booking button.</p>
               
               <ContactForm />
             </div>
@@ -136,13 +136,13 @@ const Contact = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-md">
                 <h3 className="text-xl font-semibold text-blue-600 mb-3">New Patients</h3>
-                <p className="text-gray-600 mb-4">We welcome new patients to our clinic. To schedule your first appointment, please call our office or fill out the contact form. We'll need some basic information and will help you prepare for your first visit.</p>
+                <p className="text-gray-600 mb-4">We welcome new patients to our clinic. To schedule your first appointment, please use our online booking system or call our office. We'll need some basic information and will help you prepare for your first visit.</p>
                 <p className="text-gray-600">For your first appointment, please arrive 15 minutes early to complete necessary paperwork. Bring your Alberta Health Care card, photo ID, and a list of current medications.</p>
               </div>
               
               <div className="bg-white p-6 rounded-lg shadow-md">
                 <h3 className="text-xl font-semibold text-blue-600 mb-3">Existing Patients</h3>
-                <p className="text-gray-600 mb-4">Existing patients can schedule appointments by phone, email, or through our online booking system. Same-day appointments are often available for urgent concerns.</p>
+                <p className="text-gray-600 mb-4">Existing patients can schedule appointments through our online booking system or by phone. Same-day appointments are often available for urgent concerns.</p>
                 <p className="text-gray-600">If you need to cancel or reschedule an appointment, please provide at least 24 hours' notice so we can offer the time slot to another patient.</p>
               </div>
             </div>
