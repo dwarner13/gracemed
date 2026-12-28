@@ -15,12 +15,8 @@ export const clinic = {
   faxHref: 'tel:+17807982274',
 
   // Email
-  email: 'admin@grace-familymedicalclinic.com',
-  emailHref: 'mailto:admin@grace-familymedicalclinic.com',
-
-  // Online booking (AVA EMR central booking)
-  bookingUrl:
-    'https://www.avaemr.ca/central_booking/booking_endpoints/b46cf523-9495-4164-8d29-1ebaf0ebc1ba/appointment_types',
+  email: 'admin@gracefamilymedicalclinic.com',
+  emailHref: 'mailto:admin@gracefamilymedicalclinic.com',
 
   // Address
   addressLine1: '14717 40 Ave NW',
@@ -49,3 +45,15 @@ export const clinic = {
     { days: ['Tuesday', 'Wednesday', 'Friday'], opens: '09:00', closes: '17:00' },
   ],
 } as const;
+
+// Public appointment-specific links supplied by the clinic.
+export const bookingOptions = [
+  { label: 'New Consult (Meet and Greet)', url: 'https://www.avaemr.ca/bookings/b46cf523-9495-4164-8d29-1ebaf0ebc1ba' },
+  { label: 'Walk-In', url: 'https://www.avaemr.ca/bookings/5ff9d977-468a-4373-b6a7-45d6fb183e06' },
+  { label: 'Follow-Up', url: 'https://www.avaemr.ca/bookings/6b31b29e-97e5-483f-8800-412a236411e9' },
+  { label: 'Prescription Refill', url: 'https://www.avaemr.ca/bookings/8cfbbffc-8171-4f7b-8867-e8e237f20ca8' },
+  { label: 'Pap Smear / IUD', url: 'https://www.avaemr.ca/bookings/019215f4-5e27-42cd-b02d-5ed66d35b5c1' },
+  { label: 'Form', url: 'https://www.avaemr.ca/bookings/c4350395-74a1-4931-9d46-2df92b1926b0' },
+  { label: 'Annual Physical', url: 'https://www.avaemr.ca/bookings/da4c8ce0-fee4-4858-9255-7fb9cfd63188' },
+  { label: 'WCB/OIS', url: 'https://www.avaemr.ca/bookings/280c9f11-35ad-4ee7-8c9e-ebcf275fe6ce' },
+];

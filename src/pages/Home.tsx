@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import CTA from '../components/CTA';
+import BookingMenu from '../components/BookingMenu';
 import ServiceCard from '../components/ServiceCard';
 import ClinicImage from '../components/ClinicImage';
 import ContactForm from '../components/ContactForm';
@@ -75,14 +76,9 @@ const Home = () => {
               preventive healthcare, and compassionate care for patients of all ages.
             </p>
             <div className="hero-fade mt-9 flex flex-col gap-4 sm:flex-row" style={{ animationDelay: '240ms' }}>
-              <a
-                href={clinic.bookingUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-7 py-3.5 text-lg font-semibold text-blue-700 shadow-lg shadow-blue-900/20 transition duration-300 hover:-translate-y-0.5 hover:bg-blue-50 hover:shadow-xl"
-              >
+              <BookingMenu align="start" className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-7 py-3.5 text-lg font-semibold text-blue-700 shadow-lg shadow-blue-900/20 transition duration-300 hover:-translate-y-0.5 hover:bg-blue-50 hover:shadow-xl">
                 <Calendar size={20} /> Book Appointment
-              </a>
+              </BookingMenu>
               <Link
                 to="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-white/80 px-7 py-3.5 text-lg font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-white/10"
@@ -118,14 +114,9 @@ const Home = () => {
                   </p>
                 </div>
                 <div className="shrink-0">
-                  <a
-                    href={clinic.bookingUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-blue-600/25 transition duration-300 hover:-translate-y-0.5 hover:bg-blue-700"
-                  >
+                  <BookingMenu align="start" className="inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-blue-600/25 transition duration-300 hover:-translate-y-0.5 hover:bg-blue-700">
                     <Calendar size={20} /> Book an Appointment
-                  </a>
+                  </BookingMenu>
                 </div>
               </div>
 

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone } from 'lucide-react';
 import { clinic } from '../data/clinic';
+import BookingMenu from './BookingMenu';
 
 interface CTAProps {
   title?: string;
@@ -14,12 +15,12 @@ const CTA = ({
   title = "Ready to Schedule Your Appointment?",
   subtitle = "Our team of healthcare professionals is here to provide you with the best medical care.",
   buttonText = "Book an Appointment",
-  buttonLink = clinic.bookingUrl,
+  buttonLink,
   showPhone = true,
 }: CTAProps) => {
-  const isExternal = /^https?:\/\//.test(buttonLink);
+  const isExternal = buttonLink ? /^https?:\/\//.test(buttonLink) : false;
   const buttonClass =
-    "bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-md font-medium text-lg transition duration-300";
+    "inline-flex items-center justify-center gap-2 bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-md font-medium text-lg transition duration-300";
 
   return (
     <section className="bg-blue-600 text-white py-16">
@@ -27,7 +28,9 @@ const CTA = ({
         <h2 className="text-3xl md:text-4xl font-bold mb-4">{title}</h2>
         <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8">{subtitle}</p>
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
-          {isExternal ? (
+          {!buttonLink ? (
+            <BookingMenu className={buttonClass} align="start">{buttonText}</BookingMenu>
+          ) : isExternal ? (
             <a
               href={buttonLink}
               target="_blank"
